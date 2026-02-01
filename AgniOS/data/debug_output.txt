@@ -1,0 +1,25 @@
+
+=== User: demo_iron (ID: 1) ===
+Total Meals: 93
+Meals with NO FOOD: 0
+Problem Foods Found: 8
+
+=== User: demo_night (ID: 2) ===
+Total Meals: 93
+Meals with NO FOOD: 0
+Problem Foods Found: 6
+
+=== User: demo_sensitive (ID: 3) ===
+Total Meals: 93
+Meals with NO FOOD: 0
+Problem Foods Found: 4
+
+=== User: kanak (ID: 4) ===
+Total Meals: 21
+Meals with NO FOOD: 0
+Problem Foods Found: 11
+
+=== User: kanak  (ID: 5) ===
+Total Meals: 14
+Meals with NO FOOD: 0
+Problem Foods Found: 10
